@@ -1,0 +1,5 @@
+/home/cg/Documents/remotey/gui/build/CMakeFiles/llama-desktop.dir
+/home/cg/Documents/remotey/gui/build/CMakeFiles/edit_cache.dir
+/home/cg/Documents/remotey/gui/build/CMakeFiles/rebuild_cache.dir
+/home/cg/Documents/remotey/gui/build/CMakeFiles/llama-desktop_autogen_timestamp_deps.dir
+/home/cg/Documents/remotey/gui/build/CMakeFiles/llama-desktop_autogen.dir
